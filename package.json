@@ -1,6 +1,6 @@
 {
   "name": "s3-recursive-downloader-cli",
-  "version": "1.0.7",
+  "version": "1.0.8",
   "description": "CLI to recursively download S3 objects into a local directory.",
   "main": "s3-download-directory-recursively.js",
   "bin": {
@@ -37,8 +37,7 @@
   "dependencies": {
     "@aws-sdk/client-s3": "^3.998.0",
     "@aws-sdk/credential-providers": "^3.998.0"
-  }
-  ,
+  },
   "devDependencies": {
     "aws-sdk-client-mock": "^2.1.0",
     "jest": "^29.0.0"
