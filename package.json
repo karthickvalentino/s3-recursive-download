@@ -1,6 +1,6 @@
 {
   "name": "s3-recursive-downloader-cli",
-  "version": "1.0.8",
+  "version": "1.0.9",
   "description": "CLI to recursively download S3 objects into a local directory.",
   "main": "s3-download-directory-recursively.js",
   "bin": {
