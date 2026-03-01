@@ -21,7 +21,7 @@ node s3-download-directory-recursively.js --bucket my-bucket --prefix some/path/
 npx
 
 ```bash
-npx @reciphora/s3-recursive-download --bucket my-bucket --prefix some/path/ --dest ./local-dir --region us-east-1
+npx s3-recursive-download --bucket my-bucket --prefix some/path/ --dest ./local-dir --region us-east-1
 ```
 
 Usage
@@ -43,6 +43,8 @@ node s3-download-directory-recursively.js --bucket my-bucket --dest ./backups
 
 # download a prefix with concurrency and profile
 node s3-download-directory-recursively.js --bucket my-bucket --prefix path/to/folder/ --dest ./data --concurrency 10 --profile default
+
+npx s3-recursive-download --bucket my-bucket --dest ./backups
 ```
 
 Contributing
