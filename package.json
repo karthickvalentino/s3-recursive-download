@@ -18,6 +18,10 @@
     "recursive",
     "cli"
   ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/karthickvalentino/s3-recursive-download"
+  },
   "author": {
     "name": "Karthick N",
     "email": "karthickvalentino@gmail.com"
