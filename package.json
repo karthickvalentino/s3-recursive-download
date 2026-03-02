@@ -4,7 +4,7 @@
   "description": "CLI to recursively download S3 objects into a local directory.",
   "main": "s3-download-directory-recursively.js",
   "bin": {
-    "s3-recursive-download": "s3-download-directory-recursively.js"
+    "s3-recursive-downloader-cli": "s3-download-directory-recursively.js"
   },
   "scripts": {
     "test": "jest --runInBand",
